@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#142e27">
+  <title>SnapZone | Photo gallery</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header><div class="wrap nav"><a class="brand" href="#top"><span aria-hidden="true">◉</span> SnapZone</a><a href="#gallery">My gallery ↓</a></div></header>
+  <main id="top" class="wrap">
+    <section class="hero" aria-labelledby="heading">
+      <h1 id="heading">Your photo studio<span>.</span></h1>
+      <p>Add a photo from your device or capture the moment with your camera.</p>
+      <div class="drop" id="drop">
+        <div class="lens" aria-hidden="true">◎</div>
+        <h2>Drop your photos here</h2>
+        <p>JPEG, PNG or WebP · Up to 10 MiB per photo</p>
+        <div class="actions">
+          <label class="button primary">Choose photos<input id="files" type="file" accept="image/jpeg,image/png,image/webp" multiple></label>
+          <label class="button">Take a photo<input id="camera" type="file" accept="image/*" capture="environment"></label>
+        </div>
+      </div>
+      <div role="status" id="status"></div>
+    </section>
+    <section id="gallery" aria-labelledby="gallery-title">
+      <div class="bar"><h2 id="gallery-title">My gallery</h2><span id="count">0 photos</span></div>
+      <p id="empty">Your gallery is empty. Add your first photo above.</p>
+      <div id="grid"></div>
+    </section>
+  </main>
+  <dialog id="viewer" aria-labelledby="caption">
+    <form method="dialog"><button aria-label="Close photo">Close ×</button></form>
+    <img id="full" alt=""><h2 id="caption"></h2><p id="details"></p>
+  </dialog>
+</body>
+</html>
